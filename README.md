@@ -1,0 +1,1 @@
+# Kr-tkie-zdanie-o-Izraelu
